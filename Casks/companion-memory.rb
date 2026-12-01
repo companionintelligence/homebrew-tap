@@ -1,7 +1,7 @@
 # Homebrew Cask for the Companion Memory desktop app (universal macOS build, signed and notarized)
 cask "companion-memory" do
-  version "2026.11.26"
-  sha256 "6593c7412f4a4e00e3c2362d4629a13bef40b033880b1f8cfa4bb7fc511ef2e3"
+  version "2026.12.1"
+  sha256 "4dcd0ee1a1a90eec052c78849524c2f5960caf72f6a4d2baab7234c891c061f0"
 
   url "https://github.com/companionintelligence/Companion-Memory/releases/download/desktop-v#{version}/Companion.Memory_#{version}_universal.dmg"
   name "Companion Memory"
