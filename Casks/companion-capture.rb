@@ -1,14 +1,14 @@
 # Homebrew Cask for Companion Capture (tray capture client for CI-Server)
 cask "companion-capture" do
-  version "0.2.0-alpha.10"
+  version "0.2.0-alpha.11"
 
   on_arm do
-    sha256 "53142b7f5bbbebf4e9683bf00ea212cdc072b8c8e1eb6cf838cfe6091ee63b96"
+    sha256 "bafd5a35853d2763a01bc8a1529892ac1fd1ee769ccd7edfe11cd84d030b4bbd"
 
     url "https://github.com/companionintelligence/CI-Capture/releases/download/v#{version}/Companion.Capture_#{version}_aarch64.dmg"
   end
   on_intel do
-    sha256 "6b1e775eedf688115d01e86955a927e43b0d3ed267d0d6a91c0fdb18bf00876c"
+    sha256 "9207b9f79518e2369c2ea975471bb7f427878d97b99304862d6205a6bdc72678"
 
     url "https://github.com/companionintelligence/CI-Capture/releases/download/v#{version}/Companion.Capture_#{version}_x64.dmg"
   end
